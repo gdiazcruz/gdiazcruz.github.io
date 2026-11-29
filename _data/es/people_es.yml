@@ -8,10 +8,10 @@ current:
     photo: /assets/img/gustavo_site.jpg
     description: Soy originario de Cedral, Montes de Oro, Puntarenas. Crecí en un ambiente agrícola y de naturaleza, y siempre quise estudiar ciencias, inspirado por el primer astronauta costarricense, el Dr. Franklin Chang-Díaz (sin parentesco!).
 
-  - name: Mario Salas Montero
+  - name: Kevin Fallas Brenes
     role: Tesiario de Licenciatura
     photo: /assets/img/mario_site.jpg
-    description: Mario tiene un bachillerato en Ingeniería en Agronomía de la Universidad de Costa Rica. “Me considero apasionado por la fitopatología, con experiencia en aislamiento de fitopatógenos, y pruebas tanto de laboratorio como de invernadero para evaluar sensibilidad a fungicidas. Mi tesis se basa en la caracterización morfológica y molecular de hongos de la familia Botryosphaeriaceae causantes de muerte descendente en diferente árboles frutales de Costa Rica, además de evaluar el efecto de diferentes fungicidas frente a la exposición de estos al patógeno”.
+    description: Kevin está interesado en el control biológico de enfermedades. Específicamente, en el uso de Streptomyces para el control de Phytophthora capsici en chile dulce.
 
   - name: Arturo Gutiérrez Pizarro
     role: Tesiario de Licenciatura
@@ -22,6 +22,11 @@ current:
     role: Tesiario de Licenciatura
     photo: /assets/img/andrey_site.jpg
     description: Andrey tiene un bachillerato en Ingeniería en Agronomía de la Universidad de Costa Rica. Su trabajo de tesis busca el control químico y biológico de Phytophthora patógena de piña.
+
+  - name: Mario Salas Montero
+    role: Tesiario de Licenciatura
+    photo: /assets/img/mario_site.jpg
+    description: Mario tiene un bachillerato en Ingeniería en Agronomía de la Universidad de Costa Rica. “Me considero apasionado por la fitopatología, con experiencia en aislamiento de fitopatógenos, y pruebas tanto de laboratorio como de invernadero para evaluar sensibilidad a fungicidas. Mi tesis se basa en la caracterización morfológica y molecular de hongos de la familia Botryosphaeriaceae causantes de muerte descendente en diferente árboles frutales de Costa Rica, además de evaluar el efecto de diferentes fungicidas frente a la exposición de estos al patógeno”.
 
 alumni:
   - name: Luz Elena Baldí
