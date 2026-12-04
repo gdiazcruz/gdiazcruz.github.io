@@ -440,11 +440,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/es/news/es/announcement_6/";
-            },},{id: "news-mario-defended-his-thesis",
-          title: 'Mario defended his thesis!',
+            },},{id: "news-mario-defendió-su-tesis",
+          title: '¡Mario defendió su tesis!',
           description: "",
           section: "News",handler: () => {
-              window.location.href = "/es/news/en-us/announcement_7/";
+              window.location.href = "/es/news/es/announcement_7/";
             },},{id: "projects-streptomyces",
           title: 'Streptomyces',
           description: "Caracterización de Streptomyces fitopatógenos en Costa Rica",
